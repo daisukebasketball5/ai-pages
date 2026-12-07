@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>こもれび珈琲 - 木漏れ日の中で、ゆっくり一杯</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-stone-50 text-stone-800">
+
+    <header class="bg-white border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center md:justify-between gap-3">
+            <a href="#" class="text-xl font-bold text-amber-800">こもれび珈琲</a>
+            <nav class="flex gap-6 text-sm text-stone-600">
+                <a href="#about" class="hover:text-amber-800">お店について</a>
+                <a href="#menu" class="hover:text-amber-800">メニュー</a>
+                <a href="#access" class="hover:text-amber-800">アクセス</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="bg-amber-50 py-20 md:py-28">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <p class="text-sm font-semibold text-amber-700 tracking-widest mb-3">COFFEE &amp; BAKE</p>
+                <h1 class="text-3xl md:text-5xl font-bold text-stone-900 mb-6">木漏れ日の中で、<br class="md:hidden">ゆっくり一杯。</h1>
+                <p class="text-stone-600 md:text-lg mb-8">自家焙煎のコーヒーと、毎朝焼き上げる焼き菓子のお店です。<br class="hidden md:inline">忙しい毎日の合間に、ほっと一息つける場所を。</p>
+                <a href="#menu" class="inline-block bg-amber-700 hover:bg-amber-800 text-white font-semibold px-8 py-3 rounded-full">メニューを見る</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-stone-900 mb-12">こもれび珈琲のこだわり</h2>
+                <ul class="list-disc pl-5 space-y-6 marker:text-amber-700">
+                    <li>
+                        <h3 class="font-bold text-stone-900 mb-1">自家焙煎の豆</h3>
+                        <p class="text-sm text-stone-600">店内の焙煎機で、少量ずつ丁寧に焙煎。豆の個性が引き立つ焼き加減に仕上げています。</p>
+                    </li>
+                    <li>
+                        <h3 class="font-bold text-stone-900 mb-1">毎朝焼く焼き菓子</h3>
+                        <p class="text-sm text-stone-600">スコーンやマフィンは、開店前に店内で焼き上げます。コーヒーとの相性を考えた控えめな甘さです。</p>
+                    </li>
+                    <li>
+                        <h3 class="font-bold text-stone-900 mb-1">くつろげる空間</h3>
+                        <p class="text-sm text-stone-600">大きな窓から光が差し込む、木のぬくもりを感じる店内。おひとりでも、ゆったり過ごせます。</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="menu" class="bg-white py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-stone-900 mb-12">メニュー</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div>
+                        <h3 class="text-lg font-bold text-amber-800 border-b-2 border-amber-200 pb-2 mb-4">ドリンク</h3>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between"><span>本日のブレンド</span><span class="font-semibold">¥500</span></li>
+                            <li class="flex justify-between"><span>カフェラテ</span><span class="font-semibold">¥580</span></li>
+                            <li class="flex justify-between"><span>カプチーノ</span><span class="font-semibold">¥580</span></li>
+                            <li class="flex justify-between"><span>アイスコーヒー</span><span class="font-semibold">¥520</span></li>
+                            <li class="flex justify-between"><span>ほうじ茶ラテ</span><span class="font-semibold">¥600</span></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-bold text-amber-800 border-b-2 border-amber-200 pb-2 mb-4">フード</h3>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between"><span>プレーンスコーン</span><span class="font-semibold">¥350</span></li>
+                            <li class="flex justify-between"><span>ブルーベリーマフィン</span><span class="font-semibold">¥380</span></li>
+                            <li class="flex justify-between"><span>バナナブレッド</span><span class="font-semibold">¥400</span></li>
+                            <li class="flex justify-between"><span>本日のケーキ</span><span class="font-semibold">¥550</span></li>
+                            <li class="flex justify-between"><span>ドリンクセット</span><span class="font-semibold">−¥100</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <p class="text-xs text-stone-500 text-center mt-10">※ 価格はすべて税込です。</p>
+            </div>
+        </section>
+
+        <section id="access" class="py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-stone-900 mb-12">アクセス・営業時間</h2>
+
+                <div class="bg-white rounded-xl shadow-sm p-6 md:p-8">
+                    <dl class="grid grid-cols-1 md:grid-cols-[auto_1fr] gap-x-6 gap-y-4 text-sm">
+                        <dt class="font-semibold text-stone-900">住所</dt>
+                        <dd class="text-stone-600">〒000-0000 ○○県○○市○○町 1-2-3</dd>
+
+                        <dt class="font-semibold text-stone-900">営業時間</dt>
+                        <dd class="text-stone-600">8:00〜18:00（L.O. 17:30）</dd>
+
+                        <dt class="font-semibold text-stone-900">定休日</dt>
+                        <dd class="text-stone-600">毎週水曜日</dd>
+
+                        <dt class="font-semibold text-stone-900">座席</dt>
+                        <dd class="text-stone-600">20席（カウンター 6席・テーブル 14席）</dd>
+
+                        <dt class="font-semibold text-stone-900">最寄り駅</dt>
+                        <dd class="text-stone-600">○○駅 東口から徒歩 5 分</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-stone-800 text-stone-300 py-8">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center md:justify-between gap-4">
+            <p class="text-sm">© 2026 こもれび珈琲</p>
+            <nav class="flex gap-6 text-sm text-stone-400">
+                <a href="#about" class="hover:text-white">お店について</a>
+                <a href="#menu" class="hover:text-white">メニュー</a>
+                <a href="#access" class="hover:text-white">アクセス</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
