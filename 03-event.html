@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>はじめての Tailwind CSS 勉強会 #1</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-white text-slate-800">
+
+    <header class="border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center md:justify-between gap-3">
+            <a href="#" class="font-bold text-teal-700">Web 勉強会</a>
+            <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-slate-600">
+                <a href="#about" class="hover:text-teal-700">概要</a>
+                <a href="#schedule" class="hover:text-teal-700">タイムテーブル</a>
+                <a href="#speakers" class="hover:text-teal-700">登壇者</a>
+                <a href="#venue" class="hover:text-teal-700">会場</a>
+                <a href="#faq" class="hover:text-teal-700">FAQ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="bg-teal-50 py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <p class="inline-block bg-teal-600 text-white text-xs font-semibold px-3 py-1 rounded-full mb-4">参加無料・初心者歓迎</p>
+                <h1 class="text-3xl md:text-5xl font-bold text-slate-900 mb-6">はじめての<br class="md:hidden"> Tailwind CSS 勉強会 #1</h1>
+                <p class="text-slate-600 md:text-lg mb-8">HTML と CSS の基礎がわかれば大丈夫。<br class="hidden md:inline">手を動かしながら、レスポンシブなページを一緒に作ります。</p>
+
+                <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left mb-10">
+                    <div class="bg-white rounded-lg p-4 shadow-sm">
+                        <dt class="text-xs text-slate-500">日時</dt>
+                        <dd class="font-semibold"><time datetime="2027-01-23T13:00">2027年1月23日（土）13:00〜</time></dd>
+                    </div>
+                    <div class="bg-white rounded-lg p-4 shadow-sm">
+                        <dt class="text-xs text-slate-500">会場</dt>
+                        <dd class="font-semibold">○○コワーキング</dd>
+                    </div>
+                    <div class="bg-white rounded-lg p-4 shadow-sm">
+                        <dt class="text-xs text-slate-500">定員</dt>
+                        <dd class="font-semibold">30 名（先着順）</dd>
+                    </div>
+                </dl>
+
+                <a href="#" class="inline-block bg-teal-600 hover:bg-teal-700 text-white font-semibold px-10 py-3 rounded-full">参加を申し込む</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-16 md:py-24">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">こんな方におすすめ</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <article class="border border-slate-200 rounded-xl p-6">
+                        <h3 class="font-bold text-slate-900 mb-2">CSS を学び始めた方</h3>
+                        <p class="text-sm text-slate-600">素の CSS との対応を確認しながら進めるので、Tailwind が初めてでも安心です。</p>
+                    </article>
+                    <article class="border border-slate-200 rounded-xl p-6">
+                        <h3 class="font-bold text-slate-900 mb-2">レスポンシブが苦手な方</h3>
+                        <p class="text-sm text-slate-600"><code class="bg-slate-100 px-1 rounded">md:</code> などの接頭辞を使って、スマホと PC の切り替えを体験します。</p>
+                    </article>
+                    <article class="border border-slate-200 rounded-xl p-6">
+                        <h3 class="font-bold text-slate-900 mb-2">仲間と学びたい方</h3>
+                        <p class="text-sm text-slate-600">最後に交流会の時間があります。同じように学んでいる人と話せる場です。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="bg-slate-50 py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">タイムテーブル</h2>
+                <ol class="border-l-2 border-teal-200 space-y-8 pl-6">
+                    <li>
+                        <time datetime="13:00" class="text-sm font-semibold text-teal-700">13:00</time>
+                        <h3 class="font-bold text-slate-900">受付・開場</h3>
+                    </li>
+                    <li>
+                        <time datetime="13:30" class="text-sm font-semibold text-teal-700">13:30</time>
+                        <h3 class="font-bold text-slate-900">講義：Tailwind CSS の考え方</h3>
+                        <p class="text-sm text-slate-600 mt-1">ユーティリティクラスの読み方と、素の CSS との対応を解説します。</p>
+                    </li>
+                    <li>
+                        <time datetime="14:30" class="text-sm font-semibold text-teal-700">14:30</time>
+                        <h3 class="font-bold text-slate-900">ハンズオン：LP を 1 枚作る</h3>
+                        <p class="text-sm text-slate-600 mt-1">ヘッダー・カード・フッターを、スマホと PC の両方に対応させて作ります。</p>
+                    </li>
+                    <li>
+                        <time datetime="16:00" class="text-sm font-semibold text-teal-700">16:00</time>
+                        <h3 class="font-bold text-slate-900">成果発表・交流会</h3>
+                    </li>
+                    <li>
+                        <time datetime="17:00" class="text-sm font-semibold text-teal-700">17:00</time>
+                        <h3 class="font-bold text-slate-900">終了</h3>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="speakers" class="py-16 md:py-24">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">登壇者</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <article class="flex items-center gap-5 border border-slate-200 rounded-xl p-6">
+                        <div class="w-20 h-20 shrink-0 rounded-full bg-teal-100 flex items-center justify-center text-2xl font-bold text-teal-700">A</div>
+                        <div>
+                            <h3 class="font-bold text-slate-900">登壇者 A</h3>
+                            <p class="text-xs text-teal-700 mb-2">講義担当</p>
+                            <p class="text-sm text-slate-600">フロントエンドエンジニア。デザインと実装の橋渡しが得意です。</p>
+                        </div>
+                    </article>
+                    <article class="flex items-center gap-5 border border-slate-200 rounded-xl p-6">
+                        <div class="w-20 h-20 shrink-0 rounded-full bg-amber-100 flex items-center justify-center text-2xl font-bold text-amber-700">B</div>
+                        <div>
+                            <h3 class="font-bold text-slate-900">登壇者 B</h3>
+                            <p class="text-xs text-teal-700 mb-2">ハンズオン担当</p>
+                            <p class="text-sm text-slate-600">Web 制作の講師経験あり。初心者のつまずきポイントに詳しいです。</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="venue" class="bg-slate-50 py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">会場・持ち物</h2>
+                <div class="bg-white rounded-xl shadow-sm p-6 md:p-8">
+                    <dl class="grid grid-cols-1 md:grid-cols-[8rem_1fr] gap-x-6 gap-y-4 text-sm">
+                        <dt class="font-semibold text-slate-900">会場</dt>
+                        <dd class="text-slate-600">○○コワーキング 3F セミナールーム</dd>
+
+                        <dt class="font-semibold text-slate-900">住所</dt>
+                        <dd class="text-slate-600">〒000-0000 ○○県○○市○○町 1-2-3</dd>
+
+                        <dt class="font-semibold text-slate-900">アクセス</dt>
+                        <dd class="text-slate-600">○○駅 北口から徒歩 3 分</dd>
+
+                        <dt class="font-semibold text-slate-900">持ち物</dt>
+                        <dd class="text-slate-600">ノート PC（エディタとブラウザが使えるもの）、電源アダプタ</dd>
+
+                        <dt class="font-semibold text-slate-900">参加費</dt>
+                        <dd class="text-slate-600">無料</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-16 md:py-24">
+            <div class="max-w-2xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">よくある質問</h2>
+                <div class="space-y-3">
+                    <details class="border border-slate-200 rounded-lg p-4">
+                        <summary class="font-semibold text-slate-900 cursor-pointer">プログラミング未経験でも参加できますか?</summary>
+                        <p class="mt-2 text-sm text-slate-600">HTML と CSS の基本（タグとクラスの書き方）がわかれば参加できます。</p>
+                    </details>
+                    <details class="border border-slate-200 rounded-lg p-4">
+                        <summary class="font-semibold text-slate-900 cursor-pointer">事前にインストールが必要なものはありますか?</summary>
+                        <p class="mt-2 text-sm text-slate-600">ありません。CDN を使うので、エディタとブラウザだけで始められます。</p>
+                    </details>
+                    <details class="border border-slate-200 rounded-lg p-4">
+                        <summary class="font-semibold text-slate-900 cursor-pointer">途中参加・途中退出はできますか?</summary>
+                        <p class="mt-2 text-sm text-slate-600">可能です。受付で一言お声がけください。</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-teal-600 py-16">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">一緒に手を動かしましょう</h2>
+                <p class="text-teal-50 mb-8">定員になり次第、受付を終了します。</p>
+                <a href="#" class="inline-block bg-white hover:bg-teal-50 text-teal-700 font-semibold px-10 py-3 rounded-full">参加を申し込む</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-8">
+        <div class="max-w-5xl mx-auto px-6 text-center text-sm">
+            <p>© 2026 Web 勉強会</p>
+        </div>
+    </footer>
+
+</body>
+</html>
