@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>お問い合わせ | まなびログ</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gray-50 text-gray-800">
+
+    <header class="bg-white border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center md:justify-between gap-3">
+            <a href="./06-blog.html" class="text-xl font-bold text-gray-900">まなびログ</a>
+            <nav aria-label="メインメニュー" class="flex gap-6 text-sm text-gray-600">
+                <a href="./06-blog.html" class="hover:text-gray-900">記事一覧</a>
+                <a href="#" class="hover:text-gray-900">このブログについて</a>
+                <a href="#" aria-current="page" class="text-gray-900 font-semibold">お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="grow">
+        <div class="max-w-5xl mx-auto px-6 py-12 md:py-16">
+
+            <div class="mb-10">
+                <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">お問い合わせ</h1>
+                <p class="text-gray-600">記事へのご質問やご感想は、こちらのフォームからお送りください。<br class="hidden md:inline">通常 3 営業日以内にご返信します。</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-[1fr_18rem] gap-10 items-start">
+
+                <form action="#" method="post" class="bg-white rounded-xl shadow-sm p-6 md:p-8 space-y-6">
+
+                    <p class="text-sm text-gray-500"><span class="text-red-600">*</span> は必須項目です。</p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold mb-2">お名前 <span class="text-red-600">*</span></label>
+                            <input type="text" id="name" name="name" required autocomplete="name" placeholder="山田 太郎"
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm placeholder:text-gray-400 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100 user-invalid:border-red-500">
+                        </div>
+                        <div>
+                            <label for="kana" class="block text-sm font-semibold mb-2">フリガナ</label>
+                            <input type="text" id="kana" name="kana" placeholder="ヤマダ タロウ"
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm placeholder:text-gray-400 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-semibold mb-2">メールアドレス <span class="text-red-600">*</span></label>
+                        <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm placeholder:text-gray-400 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100 user-invalid:border-red-500">
+                        <p class="text-xs text-gray-500 mt-2">ご返信はこのアドレスにお送りします。</p>
+                    </div>
+
+                    <div>
+                        <label for="category" class="block text-sm font-semibold mb-2">お問い合わせの種類 <span class="text-red-600">*</span></label>
+                        <select id="category" name="category" required
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm bg-white focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100">
+                            <option value="">選択してください</option>
+                            <option value="question">記事へのご質問</option>
+                            <option value="feedback">ご感想・ご意見</option>
+                            <option value="error">記事の誤りのご指摘</option>
+                            <option value="other">その他</option>
+                        </select>
+                    </div>
+
+                    <fieldset>
+                        <legend class="text-sm font-semibold mb-2">ご返信の希望</legend>
+                        <div class="flex flex-col sm:flex-row gap-3 sm:gap-6 text-sm">
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="reply" value="yes" checked class="w-4 h-4 accent-sky-600">
+                                返信を希望する
+                            </label>
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="reply" value="no" class="w-4 h-4 accent-sky-600">
+                                返信は不要
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div>
+                        <label for="message" class="block text-sm font-semibold mb-2">お問い合わせ内容 <span class="text-red-600">*</span></label>
+                        <textarea id="message" name="message" rows="6" required minlength="10" placeholder="ご質問の内容や、該当する記事名をお書きください。"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm placeholder:text-gray-400 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100 user-invalid:border-red-500"></textarea>
+                        <p class="text-xs text-gray-500 mt-2">10 文字以上でご入力ください。</p>
+                    </div>
+
+                    <div>
+                        <label class="flex items-start gap-2 text-sm cursor-pointer">
+                            <input type="checkbox" name="agree" required class="w-4 h-4 mt-0.5 accent-sky-600">
+                            <span><a href="#" class="text-sky-700 underline hover:text-sky-900">プライバシーポリシー</a>に同意します <span class="text-red-600">*</span></span>
+                        </label>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full sm:w-auto bg-sky-600 hover:bg-sky-700 text-white font-semibold px-10 py-3 rounded-lg">送信する</button>
+                </form>
+
+                <aside class="space-y-6">
+                    <section class="bg-white rounded-xl shadow-sm p-6">
+                        <h2 class="font-bold text-gray-900 mb-3">お問い合わせの前に</h2>
+                        <ul class="list-disc pl-5 space-y-2 text-sm text-gray-600">
+                            <li>よくある質問は<a href="#" class="text-sky-700 underline hover:text-sky-900">こちら</a>にまとめています。</li>
+                            <li>個別のコードレビューには、お応えできない場合があります。</li>
+                        </ul>
+                    </section>
+
+                    <section class="bg-white rounded-xl shadow-sm p-6">
+                        <h2 class="font-bold text-gray-900 mb-3">そのほかの連絡先</h2>
+                        <dl class="text-sm space-y-3">
+                            <div>
+                                <dt class="text-gray-500">メール</dt>
+                                <dd><a href="mailto:contact@example.com" class="text-sky-700 underline hover:text-sky-900">contact@example.com</a></dd>
+                            </div>
+                            <div>
+                                <dt class="text-gray-500">返信までの目安</dt>
+                                <dd>3 営業日以内</dd>
+                            </div>
+                        </dl>
+                    </section>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-6">
+        <div class="max-w-5xl mx-auto px-6 text-center text-sm">
+            <p>© 2026 まなびログ</p>
+        </div>
+    </footer>
+
+</body>
+</html>
