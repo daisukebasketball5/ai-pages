@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>記事一覧 | まなびログ</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center md:justify-between gap-3">
+            <a href="#" class="text-xl font-bold text-gray-900">まなびログ</a>
+            <nav aria-label="メインメニュー" class="flex gap-6 text-sm text-gray-600">
+                <a href="#" class="text-gray-900 font-semibold">記事一覧</a>
+                <a href="#" class="hover:text-gray-900">カテゴリ</a>
+                <a href="#" class="hover:text-gray-900">このブログについて</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="max-w-6xl mx-auto px-6 py-10 md:py-14 grid grid-cols-1 lg:grid-cols-[1fr_18rem] gap-10">
+
+        <main>
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8">記事一覧</h1>
+
+            <article class="relative bg-white rounded-xl shadow-sm overflow-hidden mb-10 md:flex hover:shadow-md transition-shadow">
+                <div class="h-48 md:h-auto md:w-2/5 shrink-0 bg-sky-200 flex items-center justify-center text-sky-700 font-bold">FEATURED</div>
+                <div class="p-6">
+                    <p class="text-xs mb-2">
+                        <span class="bg-sky-100 text-sky-800 px-2 py-0.5 rounded-full">CSS</span>
+                    </p>
+                    <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">
+                        <a href="#" class="after:absolute after:inset-0">Flexbox と Grid、どっちを使う？ 迷わないための考え方</a>
+                    </h2>
+                    <p class="text-sm text-gray-600 mb-4">1 方向に並べるなら Flexbox、行と列で考えるなら Grid。実際のページを例に、使い分けのコツをまとめました。</p>
+                    <time datetime="2026-12-05" class="text-xs text-gray-500">2026年12月5日</time>
+                </div>
+            </article>
+
+            <h2 class="sr-only">新着記事</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                <article class="relative bg-white rounded-xl shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+                    <div class="h-36 bg-violet-200"></div>
+                    <div class="p-5 flex flex-col grow">
+                        <p class="text-xs mb-2"><span class="bg-violet-100 text-violet-800 px-2 py-0.5 rounded-full">Tailwind</span></p>
+                        <h3 class="font-bold text-gray-900 mb-2"><a href="#" class="after:absolute after:inset-0">Play CDN で Tailwind CSS を 5 分で試す</a></h3>
+                        <p class="text-sm text-gray-600 mb-4 grow">インストール不要。script タグ 1 行で始める方法と、本番で使わない理由。</p>
+                        <time datetime="2026-12-01" class="text-xs text-gray-500">2026年12月1日</time>
+                    </div>
+                </article>
+
+                <article class="relative bg-white rounded-xl shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+                    <div class="h-36 bg-amber-200"></div>
+                    <div class="p-5 flex flex-col grow">
+                        <p class="text-xs mb-2"><span class="bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">HTML</span></p>
+                        <h3 class="font-bold text-gray-900 mb-2"><a href="#" class="after:absolute after:inset-0">article と section の使い分け</a></h3>
+                        <p class="text-sm text-gray-600 mb-4 grow">「単体で切り出しても意味が通じるか」で判断する、シンプルな基準を紹介します。</p>
+                        <time datetime="2026-11-27" class="text-xs text-gray-500">2026年11月27日</time>
+                    </div>
+                </article>
+
+                <article class="relative bg-white rounded-xl shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+                    <div class="h-36 bg-emerald-200"></div>
+                    <div class="p-5 flex flex-col grow">
+                        <p class="text-xs mb-2"><span class="bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">Git</span></p>
+                        <h3 class="font-bold text-gray-900 mb-2"><a href="#" class="after:absolute after:inset-0">はじめての git push でつまずいたこと</a></h3>
+                        <p class="text-sm text-gray-600 mb-4 grow">「Repository not found」の原因と、remote の URL を直す方法。</p>
+                        <time datetime="2026-11-20" class="text-xs text-gray-500">2026年11月20日</time>
+                    </div>
+                </article>
+
+                <article class="relative bg-white rounded-xl shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+                    <div class="h-36 bg-rose-200"></div>
+                    <div class="p-5 flex flex-col grow">
+                        <p class="text-xs mb-2"><span class="bg-sky-100 text-sky-800 px-2 py-0.5 rounded-full">CSS</span></p>
+                        <h3 class="font-bold text-gray-900 mb-2"><a href="#" class="after:absolute after:inset-0">margin と padding、gap の違いを図で理解する</a></h3>
+                        <p class="text-sm text-gray-600 mb-4 grow">「外側」「内側」「間だけ」。3 つの余白の空き方を比べます。</p>
+                        <time datetime="2026-11-12" class="text-xs text-gray-500">2026年11月12日</time>
+                    </div>
+                </article>
+            </div>
+
+            <nav aria-label="ページ送り" class="mt-12">
+                <ul class="flex justify-center items-center gap-2 text-sm">
+                    <li><span class="px-3 py-2 text-gray-400">← 前へ</span></li>
+                    <li><a href="#" aria-current="page" class="block w-10 py-2 text-center rounded-lg bg-gray-900 text-white font-semibold">1</a></li>
+                    <li><a href="#" class="block w-10 py-2 text-center rounded-lg bg-white border border-gray-200 hover:bg-gray-100">2</a></li>
+                    <li><a href="#" class="block w-10 py-2 text-center rounded-lg bg-white border border-gray-200 hover:bg-gray-100">3</a></li>
+                    <li><a href="#" class="px-3 py-2 text-gray-700 hover:text-gray-900">次へ →</a></li>
+                </ul>
+            </nav>
+        </main>
+
+        <aside class="space-y-8">
+            <section class="bg-white rounded-xl shadow-sm p-6">
+                <h2 class="font-bold text-gray-900 mb-3">このブログについて</h2>
+                <p class="text-sm text-gray-600">独学で Web 制作を学びながら、つまずいたことや分かったことを記録しています。</p>
+            </section>
+
+            <section class="bg-white rounded-xl shadow-sm p-6">
+                <h2 class="font-bold text-gray-900 mb-3">カテゴリ</h2>
+                <ul class="text-sm divide-y divide-gray-100">
+                    <li><a href="#" class="flex justify-between py-2 hover:text-gray-900">HTML <span class="text-gray-400">8</span></a></li>
+                    <li><a href="#" class="flex justify-between py-2 hover:text-gray-900">CSS <span class="text-gray-400">12</span></a></li>
+                    <li><a href="#" class="flex justify-between py-2 hover:text-gray-900">Tailwind <span class="text-gray-400">5</span></a></li>
+                    <li><a href="#" class="flex justify-between py-2 hover:text-gray-900">Git <span class="text-gray-400">3</span></a></li>
+                </ul>
+            </section>
+
+            <section class="bg-white rounded-xl shadow-sm p-6">
+                <h2 class="font-bold text-gray-900 mb-3">人気の記事</h2>
+                <ol class="list-decimal pl-5 space-y-2 text-sm marker:text-gray-400">
+                    <li><a href="#" class="hover:underline">Flexbox と Grid、どっちを使う？</a></li>
+                    <li><a href="#" class="hover:underline">margin と padding、gap の違い</a></li>
+                    <li><a href="#" class="hover:underline">はじめての git push でつまずいたこと</a></li>
+                </ol>
+            </section>
+        </aside>
+    </div>
+
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center text-sm">
+            <p>© 2026 まなびログ</p>
+        </div>
+    </footer>
+
+</body>
+</html>
