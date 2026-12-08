@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>料金プラン | Memora</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-white text-slate-800">
+
+    <header class="border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-violet-700">Memora</a>
+            <nav class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+                <a href="#" class="hover:text-slate-900">機能</a>
+                <a href="#plans" class="hover:text-slate-900">料金</a>
+                <a href="#faq" class="hover:text-slate-900">FAQ</a>
+                <a href="#" class="bg-violet-600 hover:bg-violet-700 text-white font-semibold px-4 py-2 rounded-lg">無料で始める</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="plans" class="group py-16 md:py-24">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="text-center mb-10">
+                    <h1 class="text-3xl md:text-5xl font-bold text-slate-900 mb-4">シンプルな料金プラン</h1>
+                    <p class="text-slate-600">まずは無料で。チームが増えたら、いつでもアップグレードできます。</p>
+                </div>
+
+                <fieldset class="flex justify-center mb-12">
+                    <legend class="sr-only">支払い方法</legend>
+                    <div class="inline-flex bg-slate-100 rounded-full p-1 text-sm font-semibold">
+                        <label class="px-5 py-2 rounded-full cursor-pointer text-slate-600 has-[:checked]:bg-white has-[:checked]:text-slate-900 has-[:checked]:shadow">
+                            <input type="radio" name="billing" id="monthly" class="sr-only" checked>
+                            月払い
+                        </label>
+                        <label class="px-5 py-2 rounded-full cursor-pointer text-slate-600 has-[:checked]:bg-white has-[:checked]:text-slate-900 has-[:checked]:shadow">
+                            <input type="radio" name="billing" id="yearly" class="sr-only">
+                            年払い <span class="text-violet-600">2か月分お得</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+
+                    <article class="border border-slate-200 rounded-2xl p-8 flex flex-col h-full">
+                        <h2 class="text-lg font-bold text-slate-900">Starter</h2>
+                        <p class="text-sm text-slate-500 mb-6">個人で試してみたい方に</p>
+                        <p class="mb-6">
+                            <span class="text-4xl font-bold text-slate-900">¥0</span>
+                            <span class="text-sm text-slate-500">/ずっと無料</span>
+                        </p>
+                        <ul class="space-y-3 text-sm mb-8 grow">
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>ノート 50 件まで</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>デバイス 2 台まで</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>基本の検索機能</li>
+                        </ul>
+                        <a href="#" class="block text-center border border-slate-300 hover:bg-slate-50 text-slate-900 font-semibold py-3 rounded-lg">無料で始める</a>
+                    </article>
+
+                    <article class="relative border-2 border-violet-600 rounded-2xl p-8 flex flex-col h-full shadow-xl">
+                        <p class="absolute -top-3 left-1/2 -translate-x-1/2 bg-violet-600 text-white text-xs font-semibold px-3 py-1 rounded-full">おすすめ</p>
+                        <h2 class="text-lg font-bold text-slate-900">Pro</h2>
+                        <p class="text-sm text-slate-500 mb-6">本格的に使いたい個人の方に</p>
+                        <p class="mb-6">
+                            <span class="group-has-[#yearly:checked]:hidden">
+                                <span class="text-4xl font-bold text-slate-900">¥980</span>
+                                <span class="text-sm text-slate-500">/月</span>
+                            </span>
+                            <span class="hidden group-has-[#yearly:checked]:inline">
+                                <span class="text-4xl font-bold text-slate-900">¥9,800</span>
+                                <span class="text-sm text-slate-500">/年</span>
+                            </span>
+                        </p>
+                        <ul class="space-y-3 text-sm mb-8 grow">
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>ノート無制限</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>デバイス無制限</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>全文検索・タグ機能</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>オフライン利用</li>
+                        </ul>
+                        <a href="#" class="block text-center bg-violet-600 hover:bg-violet-700 text-white font-semibold py-3 rounded-lg">14 日間無料で試す</a>
+                    </article>
+
+                    <article class="border border-slate-200 rounded-2xl p-8 flex flex-col h-full">
+                        <h2 class="text-lg font-bold text-slate-900">Team</h2>
+                        <p class="text-sm text-slate-500 mb-6">チームで情報を共有したい方に</p>
+                        <p class="mb-6">
+                            <span class="group-has-[#yearly:checked]:hidden">
+                                <span class="text-4xl font-bold text-slate-900">¥1,980</span>
+                                <span class="text-sm text-slate-500">/ユーザー/月</span>
+                            </span>
+                            <span class="hidden group-has-[#yearly:checked]:inline">
+                                <span class="text-4xl font-bold text-slate-900">¥19,800</span>
+                                <span class="text-sm text-slate-500">/ユーザー/年</span>
+                            </span>
+                        </p>
+                        <ul class="space-y-3 text-sm mb-8 grow">
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>Pro の全機能</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>共有ワークスペース</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>メンバーの権限管理</li>
+                            <li class="flex gap-2"><span class="text-violet-600 font-bold">✓</span>優先サポート</li>
+                        </ul>
+                        <a href="#" class="block text-center border border-slate-300 hover:bg-slate-50 text-slate-900 font-semibold py-3 rounded-lg">お問い合わせ</a>
+                    </article>
+                </div>
+
+                <p class="text-xs text-slate-500 text-center mt-8">※ 価格はすべて税込です。</p>
+            </div>
+        </section>
+
+        <section class="bg-slate-50 py-16 md:py-24">
+            <div class="max-w-4xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-10">プランの比較</h2>
+                <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+                    <table class="w-full min-w-[32rem] text-sm">
+                        <caption class="sr-only">プランごとの機能比較</caption>
+                        <thead>
+                            <tr class="border-b border-slate-200">
+                                <th scope="col" class="text-left font-semibold p-4">機能</th>
+                                <th scope="col" class="font-semibold p-4">Starter</th>
+                                <th scope="col" class="font-semibold p-4 text-violet-700">Pro</th>
+                                <th scope="col" class="font-semibold p-4">Team</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-center">
+                            <tr class="border-b border-slate-100">
+                                <th scope="row" class="text-left font-normal p-4">ノート数</th>
+                                <td class="p-4">50 件</td>
+                                <td class="p-4">無制限</td>
+                                <td class="p-4">無制限</td>
+                            </tr>
+                            <tr class="border-b border-slate-100">
+                                <th scope="row" class="text-left font-normal p-4">デバイス数</th>
+                                <td class="p-4">2 台</td>
+                                <td class="p-4">無制限</td>
+                                <td class="p-4">無制限</td>
+                            </tr>
+                            <tr class="border-b border-slate-100">
+                                <th scope="row" class="text-left font-normal p-4">全文検索</th>
+                                <td class="p-4 text-slate-400">—</td>
+                                <td class="p-4 text-violet-600">✓</td>
+                                <td class="p-4 text-violet-600">✓</td>
+                            </tr>
+                            <tr class="border-b border-slate-100">
+                                <th scope="row" class="text-left font-normal p-4">オフライン利用</th>
+                                <td class="p-4 text-slate-400">—</td>
+                                <td class="p-4 text-violet-600">✓</td>
+                                <td class="p-4 text-violet-600">✓</td>
+                            </tr>
+                            <tr>
+                                <th scope="row" class="text-left font-normal p-4">共有ワークスペース</th>
+                                <td class="p-4 text-slate-400">—</td>
+                                <td class="p-4 text-slate-400">—</td>
+                                <td class="p-4 text-violet-600">✓</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-16 md:py-24">
+            <div class="max-w-2xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-10">よくある質問</h2>
+                <div class="space-y-3">
+                    <details class="border border-slate-200 rounded-lg p-4">
+                        <summary class="font-semibold text-slate-900 cursor-pointer">無料トライアル後、自動で課金されますか?</summary>
+                        <p class="mt-2 text-sm text-slate-600">トライアル終了前にメールでお知らせします。お支払い情報を登録しない限り、課金されることはありません。</p>
+                    </details>
+                    <details class="border border-slate-200 rounded-lg p-4">
+                        <summary class="font-semibold text-slate-900 cursor-pointer">プランは途中で変更できますか?</summary>
+                        <p class="mt-2 text-sm text-slate-600">いつでも変更できます。差額は日割りで計算されます。</p>
+                    </details>
+                    <details class="border border-slate-200 rounded-lg p-4">
+                        <summary class="font-semibold text-slate-900 cursor-pointer">支払い方法は何がありますか?</summary>
+                        <p class="mt-2 text-sm text-slate-600">クレジットカードに対応しています。Team プランは請求書払いも選べます。</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center text-sm">
+            <p>© 2026 Memora</p>
+        </div>
+    </footer>
+
+</body>
+</html>
