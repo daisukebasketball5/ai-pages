@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>準備中 | Hoshizora</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-slate-950 text-slate-200">
+
+    <header class="px-6 py-6">
+        <p class="text-center md:text-left text-lg font-bold tracking-widest text-white">HOSHIZORA</p>
+    </header>
+
+    <main class="grow flex items-center justify-center px-6 py-12">
+        <section class="w-full max-w-xl text-center">
+
+            <p class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-300 border border-emerald-400/40 rounded-full px-3 py-1 mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                ただいま準備中
+            </p>
+
+            <h1 class="text-3xl md:text-5xl font-bold text-white mb-6">
+                新しいサイトを、<br class="md:hidden">まもなく公開します。
+            </h1>
+
+            <p class="text-slate-400 md:text-lg mb-10">
+                現在、公開に向けて準備を進めています。<br class="hidden md:inline">
+                公開予定日は <time datetime="2027-03-01" class="font-semibold text-slate-200">2027年3月1日</time> です。
+            </p>
+
+            <div class="mb-12">
+                <div class="flex justify-between text-sm mb-2">
+                    <label for="progress">準備の進み具合</label>
+                    <span class="font-semibold text-white">70%</span>
+                </div>
+                <progress id="progress" value="70" max="100"
+                    class="w-full h-2 rounded-full overflow-hidden appearance-none
+                           [&::-webkit-progress-bar]:bg-slate-800
+                           [&::-webkit-progress-value]:bg-emerald-400
+                           [&::-moz-progress-bar]:bg-emerald-400 bg-slate-800">70%</progress>
+            </div>
+
+            <form action="#" method="post" class="bg-slate-900 border border-slate-800 rounded-xl p-6 text-left">
+                <h2 class="font-semibold text-white mb-1">公開のお知らせを受け取る</h2>
+                <p class="text-sm text-slate-400 mb-4">公開したら、メールでお知らせします。</p>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <label for="email" class="sr-only">メールアドレス</label>
+                    <input type="email" id="email" name="email" required placeholder="you@example.com"
+                        class="grow bg-slate-950 border border-slate-700 rounded-lg px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-emerald-400">
+                    <button type="submit"
+                        class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3 rounded-lg">登録する</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="px-6 py-6 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center sm:justify-between gap-3 text-sm text-slate-500">
+            <p>© 2026 Hoshizora</p>
+            <nav aria-label="SNS" class="flex gap-5">
+                <a href="#" class="hover:text-white">X</a>
+                <a href="#" class="hover:text-white">Instagram</a>
+                <a href="#" class="hover:text-white">お問い合わせ</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
