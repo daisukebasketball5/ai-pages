@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>ページが見つかりません（404） | まなびログ</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gray-50 text-gray-800">
+
+    <header class="bg-white border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-6 py-4">
+            <a href="/" class="text-xl font-bold text-gray-900">まなびログ</a>
+        </div>
+    </header>
+
+    <main class="grow flex items-center justify-center px-6 py-16">
+        <section class="w-full max-w-2xl text-center">
+
+            <p class="text-7xl md:text-9xl font-black text-transparent bg-clip-text bg-linear-to-r from-sky-500 to-violet-500 mb-4" aria-hidden="true">404</p>
+
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">ページが見つかりません</h1>
+
+            <p class="text-gray-600 mb-10">
+                お探しのページは、移動または削除された可能性があります。<br class="hidden md:inline">
+                URL に間違いがないか、もう一度ご確認ください。
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-3 mb-12">
+                <a href="/" class="bg-gray-900 hover:bg-gray-700 text-white font-semibold px-8 py-3 rounded-lg">トップページへ戻る</a>
+                <a href="#" class="bg-white hover:bg-gray-100 text-gray-800 font-semibold px-8 py-3 rounded-lg border border-gray-300">お問い合わせ</a>
+            </div>
+
+            <form action="#" method="get" role="search" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto mb-12">
+                <label for="q" class="sr-only">サイト内を検索</label>
+                <input type="search" id="q" name="q" placeholder="キーワードで記事を探す"
+                    class="grow bg-white border border-gray-300 rounded-lg px-4 py-3 text-sm placeholder:text-gray-400 focus:outline-none focus:border-sky-500">
+                <button type="submit" class="bg-sky-600 hover:bg-sky-700 text-white font-semibold px-6 py-3 rounded-lg">検索</button>
+            </form>
+
+            <nav aria-label="よく読まれているページ" class="text-left bg-white rounded-xl border border-gray-200 p-6">
+                <h2 class="font-semibold text-gray-900 mb-3">よく読まれているページ</h2>
+                <ul class="text-sm">
+                    <li><a href="#" class="flex justify-between py-3 hover:text-sky-700">Flexbox と Grid、どっちを使う？ <span aria-hidden="true">→</span></a></li>
+                    <li><a href="#" class="flex justify-between py-3 hover:text-sky-700">margin と padding、gap の違い <span aria-hidden="true">→</span></a></li>
+                    <li><a href="#" class="flex justify-between py-3 hover:text-sky-700">記事一覧 <span aria-hidden="true">→</span></a></li>
+                </ul>
+            </nav>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-6">
+        <div class="max-w-5xl mx-auto px-6 text-center text-sm">
+            <p>© 2026 まなびログ</p>
+        </div>
+    </footer>
+
+</body>
+</html>
